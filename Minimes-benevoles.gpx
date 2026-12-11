@@ -9,18 +9,17 @@
     <time>2026-11-27T10:51:35.000Z</time>
   </metadata>
   <wpt lat="49.024017" lon="2.051195">
-    <name>M1 - Poste bénévole</name>
+    <name>M1 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-     <cmt>
-Orienter les coureurs vers le single marqué par le balisage.
+     <cmt>Orienter les coureurs vers le single marqué par le balisage.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires</cmt>
     <desc> Matériel : Gilet de sécurité / Téléphone
 Orienter les coureurs le single marqué par le balisage.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires</desc>
   </wpt>
   <wpt lat="49.021989" lon="2.050055">
-    <name>M2 - Poste bénévole</name>
+    <name>M2 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
      <cmt>
@@ -31,7 +30,7 @@ Orienter les coureurs sur votre gauche.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires</desc>
   </wpt>
   <wpt lat="49.021032" lon="2.047384">
-    <name>M3 - Poste bénévole</name>
+    <name>M3 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
     <cmt> Consignes : Envoyer les coureurs sur votre gauche Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
@@ -40,7 +39,7 @@ Matériel : Gilet / téléphone</cmt>
 Matériel : Gilet / téléphone</desc>
   </wpt>
   <wpt lat="49.021694" lon="2.046477">
-    <name>M4 - Poste bénévole</name>
+    <name>M4 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
     <cmt> Consignes : Envoyer les coureurs dans la bonne bifurcation en suivant le balisage.
@@ -51,7 +50,7 @@ Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs ant
 Matériel : Gilet / téléphone</desc>
   </wpt>
   <wpt lat="49.025713" lon="2.042255">
-    <name>M5 - Poste bénévole</name>
+    <name>M5 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
     <cmt> Consignes : Dirigez les coureurs sur votre gauche vers le chemin bitumé.
@@ -62,7 +61,7 @@ Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs ant
 Matériel : Gilet / téléphone</desc>
   </wpt>
   <wpt lat="49.026337" lon="2.043822">
-    <name>M6 - Poste bénévole</name>
+    <name>M6 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
     <cmt> Consignes : Envoyer les coureurs dans le chemin en dur. Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
