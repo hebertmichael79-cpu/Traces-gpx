@@ -12,9 +12,10 @@
     <name>M1 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-     <cmt>Orienter les coureurs vers le single marqué par le balisage.
+    <cmt>Signaleur / Carrefour — Matériel : Gilet de sécurité / Téléphone
+Orienter les coureurs le single marqué par le balisage.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires</cmt>
-    <desc> Matériel : Gilet de sécurité / Téléphone
+    <desc>Signaleur / Carrefour — Matériel : Gilet de sécurité / Téléphone
 Orienter les coureurs le single marqué par le balisage.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires</desc>
   </wpt>
@@ -22,10 +23,10 @@ Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs ant
     <name>M2 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-     <cmt>
+    <cmt>Signaleur / Carrefour — Matériel : Gilet de sécurité / Téléphone
 Orienter les coureurs sur votre gauche.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires</cmt>
-    <desc> Matériel : Gilet de sécurité / Téléphone
+    <desc>Signaleur / Carrefour — Matériel : Gilet de sécurité / Téléphone
 Orienter les coureurs sur votre gauche.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires</desc>
   </wpt>
@@ -33,19 +34,19 @@ Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs ant
     <name>M3 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Consignes : Envoyer les coureurs sur votre gauche Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
+    <cmt>Signaleur / Carrefour — Consignes : Envoyer les coureurs sur votre gauche Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
 Matériel : Gilet / téléphone</cmt>
-    <desc> Consignes : Envoyer les coureurs sur votre gauche Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
+    <desc>Signaleur / Carrefour — Consignes : Envoyer les coureurs sur votre gauche Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
 Matériel : Gilet / téléphone</desc>
   </wpt>
   <wpt lat="49.021694" lon="2.046477">
     <name>M4 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Consignes : Envoyer les coureurs dans la bonne bifurcation en suivant le balisage.
+    <cmt>Signaleur / Carrefour — Consignes : Envoyer les coureurs dans la bonne bifurcation en suivant le balisage.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
 Matériel : Gilet / téléphone</cmt>
-    <desc> Consignes : Envoyer les coureurs dans la bonne bifurcation en suivant le balisage.
+    <desc>Signaleur / Carrefour — Consignes : Envoyer les coureurs dans la bonne bifurcation en suivant le balisage.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
 Matériel : Gilet / téléphone</desc>
   </wpt>
@@ -53,20 +54,20 @@ Matériel : Gilet / téléphone</desc>
     <name>M5 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Consignes : Dirigez les coureurs sur votre gauche vers le chemin bitumé.
-Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
+    <cmt>Signaleur / Carrefour — Consignes : Dirigez les coureurs sur votre gauche vers le chemin bitumé.
+Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires
 Matériel : Gilet / téléphone</cmt>
-    <desc> Consignes : Dirigez les coureurs sur votre gauche vers le chemin bitumé.
-Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
+    <desc>Signaleur / Carrefour — Consignes : Dirigez les coureurs sur votre gauche vers le chemin bitumé.
+Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires
 Matériel : Gilet / téléphone</desc>
   </wpt>
   <wpt lat="49.026337" lon="2.043822">
     <name>M6 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Consignes : Envoyer les coureurs dans le chemin en dur. Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
-Matériel : Gilet / </cmt>
-    <desc> Consignes : Envoyer les coureurs dans le chemin en dur. Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
+    <cmt>Signaleur / Carrefour — Consignes : Envoyer les coureurs dans le chemin en dur. Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
+Matériel : Gilet / téléphone</cmt>
+    <desc>Signaleur / Carrefour — Consignes : Envoyer les coureurs dans le chemin en dur. Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
 Matériel : Gilet / téléphone</desc>
   </wpt>
   <trk>
