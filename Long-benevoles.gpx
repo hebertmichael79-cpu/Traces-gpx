@@ -12,37 +12,37 @@
     <name>L1 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Matériel : Gilet, téléphone
+    <cmt>Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs dans le single à gauche</cmt>
-    <desc> Matériel : Gilet, téléphone
+    <desc>Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs dans le single à gauche</desc>
   </wpt>
   <wpt lat="49.024293" lon="2.048752">
     <name>L2 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Matériel : Gilet, téléphone
+    <cmt>Matériel : Gilet, téléphone
 Consignes : Prévenir les coureurs - plaque béton sur le début de la descente</cmt>
-    <desc> Matériel : Gilet, téléphone
+    <desc>Matériel : Gilet, téléphone
 Consignes : Prévenir les coureurs - plaque béton sur le début de la descente</desc>
   </wpt>
   <wpt lat="49.021703" lon="2.048693">
     <name>L3 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Matériel : Gilet, téléphone
+    <cmt>Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs vers votre gauche</cmt>
-    <desc> Matériel : Gilet, téléphone
+    <desc>Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs vers votre gauche</desc>
   </wpt>
   <wpt lat="49.021082" lon="2.047228">
     <name>L4 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Matériel : Gilet, téléphone
+    <cmt>Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs 
  à votre gauche</cmt>
-    <desc> Matériel : Gilet, téléphone
+    <desc>Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs 
  à votre gauche</desc>
   </wpt>
@@ -50,18 +50,18 @@ Consignes : Orienter les coureurs
     <name>L5 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Matériel : Gilet, téléphone
+    <cmt>Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs dans le single</cmt>
-    <desc> Matériel : Gilet, téléphone
+    <desc>Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs dans le single</desc>
   </wpt>
   <wpt lat="49.025978" lon="2.042207">
     <name>L6 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Matériel : Gilet, téléphone
+    <cmt>Matériel : Gilet, téléphone
 Consignes : Soyez bien visible pour les coureurs, orientez les vers le chemin au plus proche de l&apos;eau</cmt>
-    <desc> Matériel : Gilet, téléphone
+    <desc>Matériel : Gilet, téléphone
 Consignes : Soyez bien visible pour les coureurs, orientez les vers le chemin au plus proche de l&apos;eau</desc>
   </wpt>
   <wpt lat="49.028383" lon="2.039109">

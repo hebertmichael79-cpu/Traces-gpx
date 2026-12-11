@@ -11,59 +11,59 @@
   <wpt lat="49.024035" lon="2.051112">
     <name>B1 - Signaleur</name>
     <sym>Flag, Blue</sym>
-     
-    <cmt>Matériel : Gilet, téléphone
+    <type>Signaleur / Carrefour</type>
+    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Envoyez les coureurs dans le single entre les poteaux bois. Signalez l&apos;orientation à prendre à l&apos;aide de vos bras</cmt>
-    <desc>Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Envoyez les coureurs dans le single entre les poteaux bois. Signalez l&apos;orientation à prendre à l&apos;aide de vos bras</desc>
   </wpt>
   <wpt lat="49.02200502343476" lon="2.05003766342998">
     <name>B2 - Signaleur</name>
     <sym>Flag, Blue</sym>
-     
-    <cmt>Matériel : Gilet, téléphone
+    <type>Signaleur / Carrefour</type>
+    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Dirigez les coureurs sur votre gauche. Signalez l&apos;orientation à prendre à l&apos;aide de vos bras qu&apos;ils puissent anticiper la trajectoire</cmt>
-    <desc>Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Dirigez les coureurs sur votre gauche. Signalez l&apos;orientation à prendre à l&apos;aide de vos bras qu&apos;ils puissent anticiper la trajectoire</desc>
   </wpt>
   <wpt lat="49.021113" lon="2.047443">
     <name>B3 - Signaleur</name>
     <sym>Flag, Blue</sym>
-     
-    <cmt>Matériel : Gilet, téléphone
+    <type>Signaleur / Carrefour</type>
+    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Dirigez les coureurs sur votre gauche. Signalez l&apos;orientation à prendre à l&apos;aide de vos bras qu&apos;ils puissent anticiper la trajectoire et prendre le virage</cmt>
-    <desc>Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Dirigez les coureurs sur votre gauche. Signalez l&apos;orientation à prendre à l&apos;aide de vos bras qu&apos;ils puissent anticiper la trajectoire et prendre le virage</desc>
   </wpt>
   <wpt lat="49.022828" lon="2.047134">
     <name>B4 - Signaleur</name>
     <sym>Flag, Blue</sym>
-     
-    <cmt>Matériel : Gilet, téléphone
+    <type>Signaleur / Carrefour</type>
+    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Dirigez les coureurs dans le single balisé. Signalez l&apos;orientation à prendre à l&apos;aide de vos bras qu&apos;ils puissent anticiper la trajectoire</cmt>
-    <desc>Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Dirigez les coureurs dans le single balisé. Signalez l&apos;orientation à prendre à l&apos;aide de vos bras qu&apos;ils puissent anticiper la trajectoire</desc>
   </wpt>
   <wpt lat="49.023087" lon="2.047896">
-    <name>B5 - Poste bénévole</name>
+    <name>B5 - Signaleur</name>
     <sym>Flag, Blue</sym>
-     
-    <cmt> </cmt>
-    <desc> </desc>
+    <type>Signaleur / Carrefour</type>
+    <cmt>Signaleur / Carrefour</cmt>
+    <desc>Signaleur / Carrefour</desc>
   </wpt>
   <wpt lat="49.023493" lon="2.047751">
-    <name>B6 - Poste bénévole</name>
+    <name>B6 - Signaleur</name>
     <sym>Flag, Blue</sym>
-     
-    <cmt> </cmt>
-    <desc> </desc>
+    <type>Signaleur / Carrefour</type>
+    <cmt>Signaleur / Carrefour</cmt>
+    <desc>Signaleur / Carrefour</desc>
   </wpt>
   <wpt lat="49.024863" lon="2.048612">
-    <name>B7 - Poste bénévole</name>
+    <name>B7 - Signaleur</name>
     <sym>Flag, Blue</sym>
-     
-    <cmt> </cmt>
-    <desc> </desc>
+    <type>Signaleur / Carrefour</type>
+    <cmt>Signaleur / Carrefour</cmt>
+    <desc>Signaleur / Carrefour</desc>
   </wpt>
   <trk>
     <name>Benjamins</name>
