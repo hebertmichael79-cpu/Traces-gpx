@@ -12,7 +12,7 @@
     <name>M1 - Poste bénévole</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Matériel : Gilet de sécurité / Téléphone
+    <cmt>
 Orienter les coureurs le single marqué par le balisage.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires</cmt>
     <desc> Matériel : Gilet de sécurité / Téléphone
@@ -23,7 +23,7 @@ Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs ant
     <name>M2 - Poste bénévole</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt> Matériel : Gilet de sécurité / Téléphone
+    <cmt>
 Orienter les coureurs sur votre gauche.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires</cmt>
     <desc> Matériel : Gilet de sécurité / Téléphone
@@ -35,7 +35,7 @@ Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs ant
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
     <cmt> Consignes : Envoyer les coureurs sur votre gauche Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
-Matériel : Gilet / téléphone</cmt>
+</cmt>
     <desc> Consignes : Envoyer les coureurs sur votre gauche Signalez l&apos;orientation à l&apos;aide de vos bras afin que les coureurs anticipent leurs trajectoires
 Matériel : Gilet / téléphone</desc>
   </wpt>
