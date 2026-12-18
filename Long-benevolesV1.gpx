@@ -12,37 +12,37 @@
     <name>L1 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs dans le single à gauche</cmt>
-    <desc>Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs dans le single à gauche</desc>
   </wpt>
   <wpt lat="49.024293" lon="2.048752">
     <name>L2 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Prévenir les coureurs - plaque béton sur le début de la descente</cmt>
-    <desc>Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Prévenir les coureurs - plaque béton sur le début de la descente</desc>
   </wpt>
   <wpt lat="49.021703" lon="2.048693">
     <name>L3 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs vers votre gauche</cmt>
-    <desc>Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs vers votre gauche</desc>
   </wpt>
-  <wpt lat="49.021082" lon="2.047228">
+  <wpt lat="49.02108" lon="2.047336">
     <name>L4 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs 
  à votre gauche</cmt>
-    <desc>Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs 
  à votre gauche</desc>
   </wpt>
@@ -50,101 +50,101 @@ Consignes : Orienter les coureurs
     <name>L5 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs dans le single</cmt>
-    <desc>Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orienter les coureurs dans le single</desc>
   </wpt>
-  <wpt lat="49.025978" lon="2.042207">
+  <wpt lat="49.025883" lon="2.042218">
     <name>L6 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Soyez bien visible pour les coureurs, orientez les vers le chemin au plus proche de l&apos;eau</cmt>
-    <desc>Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Soyez bien visible pour les coureurs, orientez les vers le chemin au plus proche de l&apos;eau</desc>
   </wpt>
   <wpt lat="49.028383" lon="2.039109">
     <name>L7 - Signaleurs x 2 + toutou bar</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Signaleur / Carrefour — Matériel : Panneau de circulation, gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Panneau de circulation, gilet, téléphone
 Consignes : Remplir les gamelles des chiens.Bloquer les éventuels véhicules sortant du parking</cmt>
-    <desc>Signaleur / Carrefour — Matériel : Panneau de circulation, gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Panneau de circulation, gilet, téléphone
 Consignes : Remplir les gamelles des chiens.Bloquer les éventuels véhicules sortant du parking</desc>
   </wpt>
   <wpt lat="49.0359" lon="2.040788">
     <name>L8 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre gauche</cmt>
-    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre gauche</desc>
   </wpt>
   <wpt lat="49.036129" lon="2.041555">
     <name>L9 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs vers la descente - prévenez que cela peut glisser</cmt>
-    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs vers la descente - prévenez que cela peut glisser</desc>
   </wpt>
   <wpt lat="49.033294" lon="2.039713">
     <name>L10 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre droite</cmt>
-    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre droite</desc>
   </wpt>
   <wpt lat="49.03184" lon="2.040356">
     <name>L11 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre droite, soyez bien visible</cmt>
-    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre droite, soyez bien visible</desc>
   </wpt>
   <wpt lat="49.030732" lon="2.042757">
     <name>L12 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre gauche</cmt>
-    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre gauche</desc>
   </wpt>
   <wpt lat="49.028638" lon="2.041604">
     <name>L13 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre gauche.
 Rappelez aux promeneurs que leurs chiens doit être attaché</cmt>
-    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre gauche.
 Rappelez aux promeneurs que leurs chiens doit être attaché</desc>
   </wpt>
-  <wpt lat="49.028569" lon="2.040796">
+  <wpt lat="49.028506" lon="2.040823">
     <name>L14 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre droite</cmt>
-    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs à votre droite</desc>
   </wpt>
-  <wpt lat="49.026332" lon="2.043704">
+  <wpt lat="49.026374" lon="2.043875">
     <name>L15 - Signaleur</name>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
-    <cmt>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs vers le chemin bitumé</cmt>
-    <desc>Signaleur / Carrefour — Matériel : Gilet, téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Orientez les coureurs vers le chemin bitumé</desc>
   </wpt>
   <trk>
