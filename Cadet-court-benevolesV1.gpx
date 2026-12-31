@@ -9,90 +9,84 @@
     <time>2026-12-24T10:04:38.000Z</time>
   </metadata>
   <wpt lat="49.024183" lon="2.051024">
-    <name>C1 - Poste bénévole</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <name>C1 - Signaleur</name>
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs dans le single.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs dans le single.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
-  <wpt lat="49.022111" lon="2.047604">
-    <name>C2 - Poste bénévole</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
-Consignes : Les coureurs arrivent en contre bas, envoyez les à votre gauche.
+  <wpt lat="49.022081" lon="2.047572">
+    <name>C2 - Signaleur</name>
+    <cmt>Consignes : Les coureurs arrivent face à vous, envoyez les à votre droite.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
-Consignes : Les coureurs arrivent en contre bas, envoyez les à votre gauche.
+    <desc>Consignes : Les coureurs arrivent face à vous, envoyez les à votre droite.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
-  <wpt lat="49.021703" lon="2.046563">
-    <name>C3 - Poste bénévole</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
-Consignes : Envoyer les coureurs sur votre gauche
-Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
-Consignes : Envoyer les coureurs sur votre gauche
-Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</desc>
+  <wpt lat="49.021666" lon="2.046571">
+    <name>C3 - Signaleur</name>
+    <cmt>Consignes : Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires et prennent le bon chemin</cmt>
+    <desc>Consignes : Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires et prennent le bon chemin</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
   <wpt lat="49.02236" lon="2.045141">
-    <name>C4 - Poste bénévole</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <name>C4 - Signaleur</name>
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs dans la bonne bifurcation en suivant le balisage
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs dans la bonne bifurcation en suivant le balisage
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
   <wpt lat="49.025841" lon="2.042212">
-    <name>C5 - Poste bénévole</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <name>C5 - Signaleur</name>
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs dans le chemin au plus proche de l&apos;eau. Attention à ce qu&apos;ils ne partent pas sur la partie bitumée.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs dans le chemin au plus proche de l&apos;eau. Attention à ce qu&apos;ils ne partent pas sur la partie bitumée.
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
   <wpt lat="49.028217" lon="2.039439">
-    <name>C6 - Poste bénévole</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <name>C6 - Signaleur</name>
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs à votre gauche afin d&apos;entamer le retour de la course
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs à votre gauche afin d&apos;entamer le retour de la course
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
   <wpt lat="49.028455" lon="2.040893">
-    <name>C7 - Poste bénévole</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <name>C7 - Signaleur</name>
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs dans le chemin au plus proche de l&apos;eau
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs dans le chemin au plus proche de l&apos;eau
 Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
   <wpt lat="49.026371" lon="2.04387">
-    <name>C8 - Poste bénévole</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <name>C8 - Signaleur</name>
+    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs dans le chemin en dur. Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
+    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet / téléphone
 Consignes : Envoyer les coureurs dans le chemin en dur. Signalez l&apos;orientation à l&apos;aide de vos bras afin qu&apos;ils anticipent leurs trajectoires</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
   <trk>
     <name>Neuville-sur-Oise Marche à pied</name>
@@ -532,7 +526,7 @@ Consignes : Envoyer les coureurs dans le chemin en dur. Signalez l&apos;orientat
       <trkpt lat="49.02124084532261" lon="2.04724146053195">
         <ele>25</ele>
       </trkpt>
-      <trkpt lat="49.02119700796902" lon="2.047192845493555">
+      <trkpt lat="49.0212188682407" lon="2.047214806079865">
         <ele>25</ele>
       </trkpt>
       <trkpt lat="49.02120421640575" lon="2.0471873972564936">
@@ -556,7 +550,7 @@ Consignes : Envoyer les coureurs dans le chemin en dur. Signalez l&apos;orientat
       <trkpt lat="49.021186808190976" lon="2.0469527624216255">
         <ele>23.01412295507394</ele>
       </trkpt>
-      <trkpt lat="49.021184246904284" lon="2.0469587723414975">
+      <trkpt lat="49.02122414505338" lon="2.046884894371033">
         <ele>23.035447639851462</ele>
       </trkpt>
       <trkpt lat="49.021185814399786" lon="2.0469551582929673">
@@ -565,7 +559,7 @@ Consignes : Envoyer les coureurs dans le chemin en dur. Signalez l&apos;orientat
       <trkpt lat="49.021185814399786" lon="2.0469551582929673">
         <ele>23.02252015038097</ele>
       </trkpt>
-      <trkpt lat="49.021185814399786" lon="2.0469551582929673">
+      <trkpt lat="49.02120479673753" lon="2.0469278097152714">
         <ele>24.91791897379784</ele>
       </trkpt>
       <trkpt lat="49.021269877406375" lon="2.0468071103096013">

@@ -17,7 +17,7 @@ Consignes : Orienter les coureurs dans le single à gauche</desc>
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
   </wpt>
-  <wpt lat="49.024293" lon="2.048752">
+  <wpt lat="49.024269" lon="2.048679">
     <name>L2 - Signaleur</name>
     <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
 Consignes : Prévenir les coureurs - plaque béton sur le début de la descente</cmt>
@@ -26,25 +26,19 @@ Consignes : Prévenir les coureurs - plaque béton sur le début de la descente<
     <sym>Flag, Blue</sym>
     <type>Signaleur / Carrefour</type>
   </wpt>
-  <wpt lat="49.022082" lon="2.047572">
+  <wpt lat="49.021922" lon="2.047408">
     <name>L3 - Signaleur</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
-Consignes : Orienter les coureurs vers votre gauche</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
-Consignes : Orienter les coureurs vers votre gauche</desc>
+    <cmt>Consignes : Orienter les coureurs vers votre droite</cmt>
+    <desc>Consignes : Orienter les coureurs vers votre droite</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
   <wpt lat="49.021674" lon="2.046584">
     <name>L4 - Signaleur</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
-Consignes : Orienter les coureurs 
- à votre gauche</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
-Consignes : Orienter les coureurs 
- à votre gauche</desc>
+    <cmt>Consignes : Orienter les coureurs sur le bon chemin</cmt>
+    <desc>Consignes : Orienter les coureurs sur le bon chemin</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
   <wpt lat="49.022371" lon="2.045104">
     <name>L5 - Signaleur</name>
@@ -140,12 +134,10 @@ Consignes : Orientez les coureurs à votre droite</desc>
   </wpt>
   <wpt lat="49.026374" lon="2.043875">
     <name>L15 - Signaleur</name>
-    <cmt>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
-Consignes : Orientez les coureurs vers le chemin bitumé</cmt>
-    <desc>Signaleur / Carrefour — Signaleur / Carrefour — Signaleur / Carrefour — Matériel : Gilet, téléphone
-Consignes : Orientez les coureurs vers le chemin bitumé</desc>
+    <cmt>Consignes : Orientez les coureurs vers le chemin bitumé</cmt>
+    <desc>Consignes : Orientez les coureurs vers le chemin bitumé</desc>
     <sym>Flag, Blue</sym>
-    <type>Signaleur / Carrefour</type>
+    <type></type>
   </wpt>
   <trk>
     <name>CergyLong</name>
